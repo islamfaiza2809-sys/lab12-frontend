@@ -10,7 +10,7 @@ function App() {
     e.preventDefault();
 
     const response = await fetch(
-      'https://YOUR-BACKEND.onrender.com/items',
+      `${process.env.REACT_APP_API_URL}/items`,
       {
         method: 'POST',
         headers: {
@@ -57,4 +57,3 @@ function App() {
 }
 
 export default App;
-
