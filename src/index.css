@@ -1,13 +1,34 @@
-/* Reset default margin/padding and set global font */
+/* Reset default browser styles */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Page background */
+/* Improve text rendering */
 body {
-  background-color: #a8b0cf;
-  padding: 20px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove default input styles on mobile */
+input,
+button {
+  font-family: inherit;
+}
+
+/* Make buttons clickable */
+button {
+  cursor: pointer;
+}
+
+/* Prevent blue highlight on click (mobile) */
+button:focus,
+input:focus {
+  outline: none;
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
