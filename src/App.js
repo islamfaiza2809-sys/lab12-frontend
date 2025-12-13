@@ -28,30 +28,32 @@ function App() {
   };
 
   return (
-    <div className="container">
-      <h1>Lab 12 – Full Stack App</h1>
+    <div className="page">
+      <div className="card">
+        <h1>Lab 12 React App</h1>
 
-      <form onSubmit={submitForm}>
-        <input
-          type="text"
-          placeholder="Enter Name"
-          value={name}
-          onChange={(e) => setName(e.target.value)}
-          required
-        />
+        <form onSubmit={submitForm}>
+          <input
+            type="text"
+            placeholder="Your Name"
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            required
+          />
 
-        <input
-          type="email"
-          placeholder="Enter Email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          required
-        />
+          <input
+            type="email"
+            placeholder="Your Email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            required
+          />
 
-        <button type="submit">Save Data</button>
-      </form>
+          <button type="submit">Save Data</button>
+        </form>
 
-      {message && <p>{message}</p>}
+        {message && <div className="success">{message}</div>}
+      </div>
     </div>
   );
 }
